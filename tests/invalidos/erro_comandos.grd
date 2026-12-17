@@ -1,0 +1,7 @@
+
+float media = 8.0;
+
+mostrar_aprovacao();
+mostrar_reprovacao("Joao");
+calcular_media(8.0);
+calcular_media("Joao", 7.0);

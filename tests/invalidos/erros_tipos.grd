@@ -1,0 +1,10 @@
+float nota = "Joao";
+
+int idade = 20;
+idade = "vinte";
+
+float media = calcular_media("Joao", 8.0);
+
+if (nota) {
+    print("Teste");
+}

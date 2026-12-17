@@ -1,0 +1,21 @@
+
+string aluno = "Joao";
+
+float nota1 = 8.0;
+float nota2 = 6.0;
+float media = calcular_media(nota1, nota2);
+
+print("Resultado do aluno:");
+print(media);
+
+if (media >= 7.0) {
+    mostrar_aprovacao(media);
+} else {
+    mostrar_reprovacao(media);
+}
+
+int contador = 0;
+
+while (contador < 3) {
+    contador = contador + 1;
+}

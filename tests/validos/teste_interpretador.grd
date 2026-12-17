@@ -1,0 +1,6 @@
+float nota = 8.5;
+int idade = 20;
+
+nota = nota + 1.0;
+idade = idade + 1;
+
